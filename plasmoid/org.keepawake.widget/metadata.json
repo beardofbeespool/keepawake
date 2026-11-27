@@ -1,0 +1,13 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Id": "org.keepawake.widget",
+        "Name": "Keep Awake",
+        "Description": "Panel button for the KeepAwake app: keeps the PC awake and shows the countdown",
+        "Icon": "preferences-system-power-management",
+        "Category": "System Information",
+        "Version": "1.0",
+        "EnabledByDefault": true
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

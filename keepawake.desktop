@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=KeepAwake
+Comment=Keep the PC awake for a chosen amount of time
+Exec=keepawake
+Icon=preferences-system-power-management
+Terminal=false
+Categories=Utility;
