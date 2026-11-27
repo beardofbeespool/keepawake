@@ -8,6 +8,10 @@ or you turn it off.
 It shows up either as a **tray icon** or as a **Plasma panel widget** (a cup that
 stretches into a pill with the countdown while it is on).
 
+| Off | On (countdown) | Right-click menu |
+|---|---|---|
+| ![Widget off: a grey cup in a circle](docs/screenshots/widget-off.png) | ![Widget on: an amber pill showing the cup and 14:57 left](docs/screenshots/widget-on.png) | ![Widget menu: durations, Turn off, Show in tray instead](docs/screenshots/widget-menu.png) |
+
 Built for KDE Plasma 6 on Wayland as a minimal replacement for caffeine-ng.
 The tray mode also works on other desktops that honour the standard
 `org.freedesktop.ScreenSaver` / `PowerManagement` D-Bus APIs or systemd-logind.
@@ -44,8 +48,10 @@ Tray icon and panel widget behave the same:
 
 - **Left-click** cycles: off, 15 min, 30 min, 1 h, 2 h, 4 h, 8 h, Indefinitely,
   then back to off. Each click restarts the countdown at the new step.
-- **Middle-click** turns it off. **Right-click** opens the menu (pick a duration
-  directly, Custom…, Show as, Turn off, Quit).
+- **Middle-click** turns it off. **Right-click** opens the menu: on the tray icon
+  you can pick a duration directly, Custom…, Show as, Turn off or Quit; on the
+  widget you can pick a duration, Turn off, or **Show in tray instead** to switch
+  back to the tray icon.
 - The tray icon shows the time left (minutes under an hour, e.g. `45`, otherwise
   hours, e.g. `2h`); hover for the exact countdown. The widget shows it in full.
 
